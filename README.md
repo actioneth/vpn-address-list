@@ -3,7 +3,7 @@
 A deduplicated routing list in plain text. Each entry is a domain name or a public IPv4 network in CIDR notation. Lines starting with `#` are comments.
 
 - [Plain-text feed](https://raw.githubusercontent.com/actioneth/vpn-address-list/main/vpn-addresses.txt)
-- Snapshot: 2,341 domains and 325 IPv4 prefixes.
+- Snapshot: 2,349 domains and 355 IPv4 prefixes.
 
 The snapshot combines public addresses from local router rules and the following upstream feeds:
 
